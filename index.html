@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jellyglint, a 3D color puzzle for Android. Game information, support and privacy from ZenTao Studio.">
+<title>Jellyglint · ZenTao Studio</title>
+<link rel="icon" href="jellyglint.png">
+<style>
+*{box-sizing:border-box}
+:root{font-family:system-ui,-apple-system,sans-serif;color:#103149;background:#f4fafa}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column}
+header,main,footer{margin:0 auto;width:min(1120px,88vw)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{height:94px;font-size:16px;font-weight:780;letter-spacing:-.03em}
+header span{display:flex;align-items:center;gap:10px}
+header i{width:26px;height:26px;display:inline-block;border-radius:50% 50% 50% 6px;transform:rotate(-45deg);border:8px solid #0b7a80}
+a{color:#015f72;font-size:15px;font-weight:670;text-decoration:underline;text-underline-offset:.28em}
+main{flex:1;display:grid;align-items:center;grid-template-columns:1.25fr 1fr;gap:6vw;padding:52px 0 76px}
+figure{margin:0;min-height:min(515px,48vw);width:100%;background:radial-gradient(ellipse at 45% 7%,#66e7e4,#26c4da 50%,#1089ca);position:relative;overflow:hidden;border-radius:13% 45% 16% 41%;display:grid;place-items:center}
+figure:after,figure:before{content:"";position:absolute;border-radius:50%;border:1px solid #ffffff9e;width:75%;aspect-ratio:1;bottom:55%;left:60%;box-shadow:0 0 0 26px #ffffff14,0 0 0 58px #ffffff18}
+figure:after{left:auto;right:74%;bottom:-36%}
+img{width:61%;border-radius:23%;transform:rotate(-7deg);box-shadow:0 26px 52px -8px #03355b7c;z-index:1}
+small{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.13em;color:#01686a;font-weight:750}
+h1{font-size:clamp(54px,7.3vw,100px);letter-spacing:-.07em;line-height:1.06;margin:14px 0 21px}
+p{font-size:clamp(17px,1.6vw,21px);line-height:1.6;color:#38586d;margin:0 0 22px;max-width:45ch}
+p.info{font-size:15px}
+nav{justify-content:flex-start;gap:26px;flex-wrap:wrap;margin-top:35px}
+nav a:first-child{padding:13px 24px;border-radius:28px;background:#073f5a;color:#fff;text-decoration:none}
+a:hover{opacity:.8}
+footer{border-top:1px solid #c4dcdf;padding:28px 0;font-size:13px;color:#466375}
+@media(max-width:730px){header{height:70px}main{display:flex;flex-direction:column-reverse;justify-content:center;gap:38px;padding:20px 0 50px}main article{width:100%}figure{min-height:0;height:clamp(200px,59vw,310px);border-radius:30px 94px 34px 92px}img{width:clamp(145px,42vw,215px)}small{font-size:11px}h1{font-size:clamp(43px,14vw,68px)}a,header{font-size:14px}nav{gap:20px}nav a:first-child{padding:12px 17px}header i{width:22px;height:22px;border-width:7px}}
+</style>
+</head>
+<body>
+<header><span><i aria-hidden="true"></i>ZenTao Studio</span><a href="mailto:links@zentaolab.com">Support</a></header>
+<main>
+<article>
+<small>Android &nbsp; · &nbsp; 3D color puzzle</small>
+<h1>Jellyglint</h1>
+<p>Turn the sculpture, read the colors and choose your next jelly. Each move reveals another layer. Keep a dock open for the color you need next.</p>
+<p class="info">Explore 2,000 puzzles across 200 seas. Play without an account. Designed for adults aged 18 and over. Contains ads.</p>
+<nav aria-label="Jellyglint information">
+<a href="zentao-studio-privacy/jellyglint/">Privacy policy</a>
+<a href="mailto:links@zentaolab.com?subject=Jellyglint%20support">Get game help</a>
+</nav>
+</article>
+<figure><img src="jellyglint.png" alt="The golden Jellyglint jelly"></figure>
+</main>
+<footer><span>© 2026 ZenTao Studio</span><a href="mailto:links@zentaolab.com">links@zentaolab.com</a></footer>
+</body></html>
