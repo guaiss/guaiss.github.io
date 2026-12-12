@@ -3,49 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jellyglint, a 3D color puzzle for Android. Game information, support and privacy from ZenTao Studio.">
-<title>Jellyglint · ZenTao Studio</title>
-<link rel="icon" href="jellyglint.png">
-<style>
-*{box-sizing:border-box}
-:root{font-family:system-ui,-apple-system,sans-serif;color:#103149;background:#f4fafa}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column}
-header,main,footer{margin:0 auto;width:min(1120px,88vw)}
-header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-header{height:94px;font-size:16px;font-weight:780;letter-spacing:-.03em}
-header span{display:flex;align-items:center;gap:10px}
-header i{width:26px;height:26px;display:inline-block;border-radius:50% 50% 50% 6px;transform:rotate(-45deg);border:8px solid #0b7a80}
-a{color:#015f72;font-size:15px;font-weight:670;text-decoration:underline;text-underline-offset:.28em}
-main{flex:1;display:grid;align-items:center;grid-template-columns:1.25fr 1fr;gap:6vw;padding:52px 0 76px}
-figure{margin:0;min-height:min(515px,48vw);width:100%;background:radial-gradient(ellipse at 45% 7%,#66e7e4,#26c4da 50%,#1089ca);position:relative;overflow:hidden;border-radius:13% 45% 16% 41%;display:grid;place-items:center}
-figure:after,figure:before{content:"";position:absolute;border-radius:50%;border:1px solid #ffffff9e;width:75%;aspect-ratio:1;bottom:55%;left:60%;box-shadow:0 0 0 26px #ffffff14,0 0 0 58px #ffffff18}
-figure:after{left:auto;right:74%;bottom:-36%}
-img{width:61%;border-radius:23%;transform:rotate(-7deg);box-shadow:0 26px 52px -8px #03355b7c;z-index:1}
-small{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.13em;color:#01686a;font-weight:750}
-h1{font-size:clamp(54px,7.3vw,100px);letter-spacing:-.07em;line-height:1.06;margin:14px 0 21px}
-p{font-size:clamp(17px,1.6vw,21px);line-height:1.6;color:#38586d;margin:0 0 22px;max-width:45ch}
-p.info{font-size:15px}
-nav{justify-content:flex-start;gap:26px;flex-wrap:wrap;margin-top:35px}
-nav a:first-child{padding:13px 24px;border-radius:28px;background:#073f5a;color:#fff;text-decoration:none}
-a:hover{opacity:.8}
-footer{border-top:1px solid #c4dcdf;padding:28px 0;font-size:13px;color:#466375}
-@media(max-width:730px){header{height:70px}main{display:flex;flex-direction:column-reverse;justify-content:center;gap:38px;padding:20px 0 50px}main article{width:100%}figure{min-height:0;height:clamp(200px,59vw,310px);border-radius:30px 94px 34px 92px}img{width:clamp(145px,42vw,215px)}small{font-size:11px}h1{font-size:clamp(43px,14vw,68px)}a,header{font-size:14px}nav{gap:20px}nav a:first-child{padding:12px 17px}header i{width:22px;height:22px;border-width:7px}}
-</style>
+<meta name="description" content="The Android apps and games from ZenTao Studio. Find downloads, support, and privacy information.">
+<meta name="theme-color" content="#f7f6ee">
+<link rel="canonical" href="https://guaiss.github.io/">
+<link rel="stylesheet" href="/assets/studio/studio.css">
+<title>ZenTao Studio · Android Apps &amp; Games</title>
 </head>
 <body>
-<header><span><i aria-hidden="true"></i>ZenTao Studio</span><a href="mailto:links@zentaolab.com">Support</a></header>
-<main>
-<article>
-<small>Android &nbsp; · &nbsp; 3D color puzzle</small>
-<h1>Jellyglint</h1>
-<p>Turn the sculpture, read the colors and choose your next jelly. Each move reveals another layer. Keep a dock open for the color you need next.</p>
-<p class="info">Explore 2,000 puzzles across 200 seas. Play without an account. Designed for adults aged 18 and over. Contains ads.</p>
-<nav aria-label="Jellyglint information">
-<a href="zentao-studio-privacy/jellyglint/">Privacy policy</a>
-<a href="mailto:links@zentaolab.com?subject=Jellyglint%20support">Get game help</a>
-</nav>
-</article>
-<figure><img src="jellyglint.png" alt="The golden Jellyglint jelly"></figure>
+<header class="wrap site-header">
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>ZenTao Studio</a>
+  <nav class="site-nav" aria-label="Main navigation"><a href="/#products">Apps</a><a class="nav-support" href="mailto:hello@zentaolab.com">Support <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div>
+    <h1>Useful apps.<span>Playful games.</span></h1>
+    <p>Android apps from ZenTao Studio. Find tools for everyday tasks, or take a break with a quiz or puzzle.</p>
+    <a class="cta" href="#products">Explore our apps <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="art-tile art-a"><img class="" src="/assets/studio/jellyglint.webp" alt="" width="256" height="256"></div>
+    <div class="art-tile art-b"><img class="" src="/assets/studio/termsail.webp" alt="" width="256" height="256"></div>
+    <div class="art-tile art-c"><img class="" src="/assets/studio/bible-quiz.webp" alt="" width="256" height="256"></div>
+    <div class="art-tile art-d"><img class="" src="/assets/studio/rotation.webp" alt="" width="256" height="256"></div>
+  </div>
+</section>
+<section class="catalog" id="products" aria-labelledby="products-title"><div class="section-top"><h2 id="products-title">Android tools</h2></div><ul class="cards "><li><a class="app-card" href="/rotation/"><img class="app-icon" src="/assets/studio/rotation.webp" alt="" width="256" height="256"><div class="app-copy"><h3>Rotation Control</h3><p>Choose how your screen rotates. Set a different orientation for each app.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="app-card" href="/file-expert/"><img class="app-icon" src="/assets/studio/file-expert.webp" alt="" width="256" height="256"><div class="app-copy"><h3>File Expert</h3><p>Browse, search, and organize the files on your Android device.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="app-card" href="/hop/"><img class="app-icon" src="/assets/studio/hop.webp" alt="" width="256" height="256"><div class="app-copy"><h3>Hop</h3><p>Inspect your Wi-Fi and troubleshoot connections with Ping, Traceroute, and DNS.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="app-card" href="/noted/"><img class="app-icon" src="/assets/studio/noted.webp" alt="" width="256" height="256"><div class="app-copy"><h3>Noted</h3><p>Keep a searchable history of Android notifications so you can find messages you missed.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="app-card" href="/sidepad/"><img class="app-icon" src="/assets/studio/sidepad.webp" alt="" width="256" height="256"><div class="app-copy"><h3>Sidepad</h3><p>Capture notes in a floating window while you work in other apps.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="app-card" href="/termsail/"><img class="app-icon" src="/assets/studio/termsail.webp" alt="" width="256" height="256"><div class="app-copy"><h3>TermSail</h3><p>Connect to your servers with SSH or Mosh and manage remote files over SFTP.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li></ul></section>
+<section class="catalog" id="games" aria-labelledby="games-title"><div class="section-top"><h2 id="games-title">Games</h2></div><ul class="cards games"><li><a class="app-card" href="/bible-quiz/"><img class="app-icon" src="/assets/studio/bible-quiz.webp" alt="" width="256" height="256"><div class="app-copy"><h3>Bible Quiz: Daily Trivia</h3><p>Explore Bible stories through quizzes and read the passages behind each answer.</p></div><span class="app-arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="app-card" href="/jellyglint/"><img class="app-icon" src="/assets/studio/jellyglint.webp" alt="" width="256" height="256"><div class="app-copy"><h3>Jellyglint</h3><p>Rotate colorful 3D sculptures and solve puzzles one layer at a time.</p><span class="status">Coming to Google Play</span></div><span class="app-arrow" aria-hidden="true">↗</span></a></li></ul></section>
 </main>
-<footer><span>© 2026 ZenTao Studio</span><a href="mailto:links@zentaolab.com">links@zentaolab.com</a></footer>
-</body></html>
+<footer class="wrap site-footer"><span>© 2026 ZenTao Studio</span><div class="footer-links"><a href="/zentao-studio-privacy/">Privacy policies</a><a href="mailto:hello@zentaolab.com">Support</a></div></footer>
+</body>
+</html>
